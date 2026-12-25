@@ -301,3 +301,6 @@ The service is one JVM process. Checklist for replacing the Java service:
 ## License
 
 [GNU GPL v3](LICENSE).
+
+The software is provided **"as is"**, with no warranty and no liability of the maintainers for how
+third parties use it — see [`DISCLAIMER.md`](DISCLAIMER.md).
